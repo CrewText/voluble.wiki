@@ -14,3 +14,17 @@ Since we don't require the collection of a Contact's personal information for a 
 
 ### Data Storage
 Once a User has collected a Contact's PII and transferred it to Voluble, it is stored securely in the same way as a User's information.
+
+#### What We Store
+Auth0 stores all of the information we provide securely. Read more on [Auth0's security statement](https://auth0.com/security).
+* ✔️ The information is stored in this place
+* ❌ The information is not stored here at all
+
+| Information | Voluble DB | Auth0
+|-------------|:----------:|:----:|
+| Voluble User ID | ✔️ | ❌ |
+| Auth0 User ID | ✔️ | ✔️ |
+| Name | ❌  | ✔️ |
+| Email Address | ❌  | ✔️  |
+| Social media usernames | ❌  | ✔️ |
+| User privileges | ✔️  | ❌ |
