@@ -28,3 +28,4 @@ Auth0 stores all of the information we provide securely. Read more on [Auth0's s
 | Email Address | ❌  | ✔️  |
 | Social media usernames | ❌  | ✔️ |
 | User privileges | ✔️  | ❌ |
+| User organization ID | ✔️ | ❌ |
